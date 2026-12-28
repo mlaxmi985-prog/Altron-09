@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT ALTRON",
+  "description": "Max-storage autonomous AI command system powered by IndexedDB (AltronMegaDB), 10 specialized multi-agents, 10 offline power tools, zero-trust vault, and optional live Gemini integration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
